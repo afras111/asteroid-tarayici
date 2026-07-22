@@ -1,2 +1,4 @@
 gcc
+g++
 python3-dev
+libstdc++-12-dev
