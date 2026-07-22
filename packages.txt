@@ -1,1 +1,2 @@
-libswe-dev
+gcc
+python3-dev
