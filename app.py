@@ -170,7 +170,7 @@ ASTEROIDS = {
     461:"Saskia",462:"Eriphyla",463:"Lola",464:"Megaira",465:"Alekto",
     466:"Tisiphone",467:"Laura",468:"Lina",469:"Argentina",470:"Kilia",
     471:"Papagena",472:"Roma",473:"Nolli",474:"Prudentia",475:"Ocllo",
-    476:"Hedwig",477:"Italia",478:"Tergeste",479,"Caprera":479,480:"Hansa",
+    476:"Hedwig",477:"Italia",478:"Tergeste",479:"Caprera",480:"Hansa",
     481:"Emita",482:"Petrina",483:"Seppina",484:"Pittsburghia",485:"Genua",
     486:"Cremona",487:"Venetia",488:"Kreusa",489:"Comacina",490:"Veritas",
     491:"Carina",492:"Gismonda",493:"Griseldis",494:"Virtus",495:"Eulalia",
